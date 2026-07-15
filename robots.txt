@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ferrisbueller69.github.io/ferris-automations/sitemap.xml
